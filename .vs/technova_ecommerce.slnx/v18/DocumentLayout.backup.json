@@ -1,0 +1,554 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\views\\categories\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Controllers\\CategoriesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:technova_ecommerce\\Controllers\\CategoriesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|d:\\zabist\\fall 2026\\scd_c\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\models\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{908DAD47-F559-68A5-8798-9FC2F72D37BC}|technova_ecommerce\\technova_ecommerce.csproj|solutionrelative:technova_ecommerce\\models\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 308,
+          "SelectedChildIndex": 68,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:153:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:154:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:155:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:156:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:157:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:158:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:159:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:160:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:161:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:162:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:163:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:164:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:165:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:168:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:169:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:166:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:170:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:171:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:175:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:176:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:177:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:174:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:172:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:173:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:152:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "technova_ecommerce\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T05:11:51.621Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Program.cs",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Program.cs",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Program.cs",
+              "RelativeToolTip": "technova_ecommerce\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T05:10:44.063Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "technova_ecommerce\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T05:07:48.051Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "technova_ecommerce\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T05:01:01.811Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Models\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Models\\Entities\\Product.cs",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Models\\Entities\\Product.cs",
+              "RelativeToolTip": "technova_ecommerce\\Models\\Entities\\Product.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T05:00:16.114Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "technova_ecommerce\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAqwB4AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T04:15:40.347Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "technova_ecommerce\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T04:09:22.555Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "technova_ecommerce\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T04:09:11.456Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Categories\\Details.cshtml",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Views\\Categories\\Details.cshtml",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Categories\\Details.cshtml",
+              "RelativeToolTip": "technova_ecommerce\\Views\\Categories\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T04:07:57.592Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "technova_ecommerce\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T04:07:43.018Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "technova_ecommerce\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-19T04:04:03.124Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "technova_ecommerce\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwCcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T04:00:31.321Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "technova_ecommerce\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T03:59:13.237Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\appsettings.json",
+              "RelativeDocumentMoniker": "technova_ecommerce\\appsettings.json",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\appsettings.json",
+              "RelativeToolTip": "technova_ecommerce\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-19T03:52:04.799Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Models\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "technova_ecommerce\\Models\\DatabaseContext.cs",
+              "ToolTip": "D:\\ZABIST\\Fall 2026\\SCD_C\\technova-ecommerce-sol-2026-c\\technova_ecommerce\\Models\\DatabaseContext.cs",
+              "RelativeToolTip": "technova_ecommerce\\Models\\DatabaseContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T03:45:06.661Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

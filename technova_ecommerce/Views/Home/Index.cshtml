@@ -1,8 +1,58 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+﻿@using technova_ecommerce.Models.Entities
+@model IEnumerable<Category>
+@{
+    ViewData["Title"] = "Home";
+    var first = true;
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="text-center mb-4">
+    <h1 class="display-5">Welcome to TechNova</h1>
+    <p class="lead">Browse our products by category.</p>
 </div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">No categories yet. Log in as an Admin to add some.</div>
+}
+else
+{
+    <div class="accordion" id="categoryAccordion">
+        @foreach (var category in Model)
+        {
+            var headingId = $"heading{category.CategoryId}";
+            var bodyId = $"category{category.CategoryId}";
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="@headingId">
+                    <button class="accordion-button @(first ? "" : "collapsed")" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#@bodyId"
+                            aria-expanded="@(first ? "true" : "false")" aria-controls="@bodyId">
+                        @category.CategoryName
+                        <span class="badge bg-secondary ms-2">@category.Products.Count</span>
+                    </button>
+                </h2>
+                <div id="@bodyId" class="accordion-collapse collapse @(first ? "show" : "")"
+                     aria-labelledby="@headingId" data-bs-parent="#categoryAccordion">
+                    <div class="accordion-body">
+                        @if (category.Products.Count == 0)
+                        {
+                            <p class="text-muted mb-0">No products in this category yet.</p>
+                        }
+                        else
+                        {
+                            <ul class="list-group">
+                                @foreach (var product in category.Products.OrderBy(p => p.ProductName))
+                                {
+                                    <li class="list-group-item d-flex justify-content-between">
+                                        <span>@product.ProductName</span>
+                                        <span>@product.StockPrice.ToString("C")</span>
+                                    </li>
+                                }
+                            </ul>
+                        }
+                    </div>
+                </div>
+            </div>
+            first = false;
+        }
+    </div>
+}
